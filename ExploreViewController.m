@@ -283,7 +283,7 @@
     id item = [self itemAtIndexPath:indexPath];
     if (!item) return;
     if (self.isSearching || indexPath.section == 2) {
-        NSMutableArray *list = self.isSearching ? self.results : self.recent;
+        NSArray *list = self.isSearching ? self.results : self.recent;
         if (self.isSearching) {
             PhotoViewerViewController *viewer = [[PhotoViewerViewController alloc] initWithAssets:list index:indexPath.item];
             [self presentViewController:[[UINavigationController alloc] initWithRootViewController:viewer] animated:YES completion:nil];
