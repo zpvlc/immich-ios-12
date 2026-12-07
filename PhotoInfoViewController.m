@@ -113,8 +113,6 @@ static NSNumber *Num(id v) { v = NilIfNull(v); return [v isKindOfClass:[NSNumber
 }
 - (NSArray *)actionIcons {
     if ([self isTrashedAsset]) return @[[Icons shareIcon], [Icons uploadIcon], [Icons trashIcon]];
-    BOOL locked = [[self visibility] isEqualToString:@"locked"];
-    BOOL archived = [[self visibility] isEqualToString:@"archive"];
     BOOL fav = [Num(self.asset[@"isFavorite"]) boolValue];
     return @[[Icons shareIcon], [Icons photosIcon], [Icons folderIcon], [Icons archiveIcon],
              fav ? [Icons heartFillIcon] : [Icons heartIcon], [Icons trashIcon]];
