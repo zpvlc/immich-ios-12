@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>com.zpvlc.immich12</string>
+  <key>CFBundleExecutable</key><string>Immich</string>
+  <key>CFBundleName</key><string>Immich</string>
+  <key>CFBundleDisplayName</key><string>Immich</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>MinimumOSVersion</key><string>12.0</string>
+  <key>LSRequiresIPhoneOS</key><true/>
+  <key>UIDeviceFamily</key><array><integer>1</integer></array>
+  <key>UIRequiredDeviceCapabilities</key><array><string>arm64</string></array>
+  <key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+  <key>UIStatusBarStyle</key><string>UIStatusBarStyleDefault</string>
+  <key>NSAppTransportSecurity</key><dict><key>NSAllowsArbitraryLoads</key><true/></dict>
+  <key>NSPhotoLibraryUsageDescription</key><string>Нужен доступ к фото, чтобы загружать их в ваш Immich.</string>
+  <key>NSPhotoLibraryAddUsageDescription</key><string>Нужен доступ, чтобы сохранять фото из Immich в галерею.</string>
+  <key>CFBundleIcons</key>
+  <dict>
+    <key>CFBundlePrimaryIcon</key>
+    <dict>
+      <key>CFBundleIconFiles</key><array><string>AppIcon60x60</string></array>
+      <key>CFBundleIconName</key><string>AppIcon</string>
+    </dict>
+  </dict>
+  <key>UILaunchImages</key>
+  <array>
+    <dict>
+      <key>UILaunchImageName</key><string>Launch-568h</string>
+      <key>UILaunchImageMinimumOSVersion</key><string>8.0</string>
+      <key>UILaunchImageOrientation</key><string>Portrait</string>
+      <key>UILaunchImageSize</key><string>{320, 568}</string>
+    </dict>
+  </array>
+</dict>
+</plist>
